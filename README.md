@@ -35,6 +35,7 @@ powershell -NoProfile -STA -ExecutionPolicy Bypass -File .\osd.ps1
 
 - `osd.ps1` — сам индикатор.
 - `media-player.ps1` — отдельный мини-плеер (медиасессия Windows, play/pause/next); не запускается автоматически.
+- `indicator-preview.png` — как выглядит плашка.
 
 ## Лицензия
 
